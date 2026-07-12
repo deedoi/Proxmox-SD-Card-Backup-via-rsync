@@ -192,3 +192,4 @@ mount -a   # fstab UUID entry remounts it automatically at /mnt/sdcard
 - **Key-based SSH auth** (`ssh-copy-id pve-backup`) — deliberately skipped for now in favor of typing the password each time. Would be required if this is ever automated via `launchd`, since scheduled jobs can't respond to interactive password prompts.
 - **ext4 reformat** — would fully resolve the Thai-filename issue and add proper journaling, at the cost of native macOS readability.
 - **`launchd` scheduling** — not yet set up; current workflow is manual, one-folder-at-a-time rsync runs.
+ 
