@@ -110,7 +110,7 @@ systemctl restart sshd
 ```
 
 Reconnect — warnings gone, regardless of what the client tries to send.
-
+![Fixed config in SSHD for locale issue](images/edited-sshd-config-fixed-locale-issue.png)
 ## 8. rsync commands (run individually, one folder at a time)
 
 Plain sync (add/update only, exFAT-safe flags):
